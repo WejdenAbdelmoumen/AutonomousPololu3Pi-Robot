@@ -1,0 +1,13 @@
+# Build output
+build/
+**/build/
+*.elf
+*.uf2
+*.bin
+*.hex
+*.map
+*.d
+*.o
+
+# Local tooling and generated files
+.vscode/
